@@ -10,8 +10,6 @@ import jsPDF from 'jspdf'
 function ViewResume() {
 
   const [resumeData,setresumeData]=useState({})
-
-
   const {id} =useParams()
   console.log(id);
 
